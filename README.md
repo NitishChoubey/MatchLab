@@ -4,7 +4,17 @@ What happens when a developer wants to switch careers? MatchLab compares jobs ra
 
 ![Two rankings for a mobile developer moving into retrieval](docs/workspace.png)
 
-## Run
+## Public demo
+
+[Open MatchLab](https://nitishchoubey.github.io/MatchLab/) · [Inspect the benchmark](docs/EVALUATION.md)
+
+Try **Mobile to retrieval** and compare the two ranked lists. Change the goal to "Backend engineer building APIs" or select a different profile. Open Evaluation for the saved 12-case comparison.
+
+The hosted demo runs in the browser. Demo inputs use precomputed MiniLM similarities from the Python engine. Custom text loads a quantized MiniLM model from Hugging Face via Transformers.js. Custom scores may differ from Python due to quantization and chunking. PDF.js and Transformers.js load from jsDelivr on demand. The app processes resumes on the device and saves filters only in browser storage. Use Clear history on a shared computer. The optional LLM assistant requires the local version.
+
+To update Pages, run `python -m tools.export_scores` and `python tools/build_pages.py` after rebuilding the benchmark. Commit the regenerated files in docs. GitHub Pages publishes main /docs.
+
+## Run locally
 
 Use Python 3.12. On Windows run `.\start.ps1` from PowerShell. It creates a virtual environment if absent and fetches the model on first use. Alternatively use the following commands from the repository root.
 
