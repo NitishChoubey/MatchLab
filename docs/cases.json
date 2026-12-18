@@ -1,0 +1,170 @@
+[
+  {
+    "name": "Mobile to retrieval",
+    "resume": "Android developer building Compose mobile checkout with Kotlin Java Room and Retrofit. Python FAISS and SQL project.",
+    "prefs": {
+      "goal": "AI Engineer building semantic search and retrieval systems",
+      "minimum": 20000,
+      "exclude": [
+        "Android"
+      ]
+    },
+    "labels": {
+      "J10": 2,
+      "J11": 2,
+      "J13": 1,
+      "J14": 1
+    }
+  },
+  {
+    "name": "Analyst to pipelines",
+    "resume": "SQL Excel Tableau data analyst analyzing retention and product funnels. Python.",
+    "prefs": {
+      "goal": "Data Engineer building streaming ETL pipelines with Kafka",
+      "mode": "remote"
+    },
+    "labels": {
+      "J61": 2,
+      "J63": 2,
+      "J01": 1
+    }
+  },
+  {
+    "name": "Frontend to backend",
+    "resume": "React TypeScript HTML and CSS frontend developer building web dashboards. REST APIs Python",
+    "prefs": {
+      "goal": "Backend Engineer building payment APIs",
+      "minimum": 30000
+    },
+    "labels": {
+      "J00": 2,
+      "J01": 1,
+      "J03": 1,
+      "J04": 2
+    }
+  },
+  {
+    "name": "Infrastructure to AI",
+    "resume": "Platform engineer running Kubernetes Docker Linux Terraform AWS clusters. Python ML evaluation.",
+    "prefs": {
+      "goal": "AI Engineer evaluating models and ranking recommendations",
+      "mode": "onsite"
+    },
+    "labels": {
+      "J10": 2,
+      "J12": 2,
+      "J14": 2
+    }
+  },
+  {
+    "name": "Quality to Android",
+    "resume": "QA automation engineer testing mobile apps with Selenium Java pytest and Kotlin",
+    "prefs": {
+      "goal": "Native Android mobile developer Kotlin Compose",
+      "cities": [
+        "Delhi"
+      ],
+      "minimum": 1
+    },
+    "labels": {
+      "J20": 2,
+      "J21": 2,
+      "J23": 2
+    }
+  },
+  {
+    "name": "Backend to platform",
+    "resume": "Python FastAPI SQL Redis backend engineer. Docker and AWS deployment.",
+    "prefs": {
+      "goal": "Platform engineer operating cloud infrastructure Kubernetes",
+      "minimum": 40000
+    },
+    "labels": {
+      "J50": 2,
+      "J51": 2,
+      "J53": 2
+    }
+  },
+  {
+    "name": "Design to web",
+    "resume": "Product designer working on prototypes Figma mobile user research accessibility HTML CSS",
+    "prefs": {
+      "goal": "Frontend developer building accessible React web forms",
+      "minimum": 1
+    },
+    "labels": {
+      "J40": 2,
+      "J41": 2,
+      "J43": 2,
+      "J44": 2
+    }
+  },
+  {
+    "name": "Backend to analysis",
+    "resume": "Backend engineer Python SQL Docker Redis and database query optimization",
+    "prefs": {
+      "goal": "Data analyst building dashboards with Tableau and Excel",
+      "mode": "remote"
+    },
+    "labels": {
+      "J31": 2,
+      "J33": 2
+    }
+  },
+  {
+    "name": "Stay in backend",
+    "resume": "Backend engineer building Python REST APIs with FastAPI Redis SQL Docker",
+    "prefs": {
+      "goal": "Backend Engineer designing APIs"
+    },
+    "labels": {
+      "J00": 2,
+      "J01": 2,
+      "J02": 2,
+      "J03": 2,
+      "J04": 2
+    }
+  },
+  {
+    "name": "Stay in AI",
+    "resume": "AI Engineer testing semantic search and agent memory with FAISS PyTorch Transformers",
+    "prefs": {
+      "goal": "AI Engineer in search"
+    },
+    "labels": {
+      "J10": 2,
+      "J11": 2,
+      "J12": 2,
+      "J13": 2,
+      "J14": 2
+    }
+  },
+  {
+    "name": "Stay in design",
+    "resume": "Product Designer Figma research and mobile prototypes",
+    "prefs": {
+      "goal": "Product Designer"
+    },
+    "labels": {
+      "J70": 2,
+      "J71": 2,
+      "J72": 2,
+      "J73": 2,
+      "J74": 2
+    }
+  },
+  {
+    "name": "Stay in QA",
+    "resume": "QA Engineer testing APIs and browsers Selenium pytest Java",
+    "prefs": {
+      "goal": "QA Engineer"
+    },
+    "labels": {
+      "J80": 2,
+      "J81": 2,
+      "J82": 2,
+      "J83": 2,
+      "J84": 2
+    }
+  }
+]

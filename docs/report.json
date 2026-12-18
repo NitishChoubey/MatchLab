@@ -1,0 +1,457 @@
+{
+  "summary": {
+    "baseline": {
+      "precision": 0.3333,
+      "ndcg": 0.3333,
+      "violation": 0.2778,
+      "returned": 3
+    },
+    "filtered": {
+      "precision": 0.3333,
+      "ndcg": 0.3333,
+      "violation": 0.0,
+      "returned": 3
+    },
+    "personalized": {
+      "precision": 0.7778,
+      "ndcg": 0.8464,
+      "violation": 0.0,
+      "returned": 3
+    }
+  },
+  "cases": [
+    {
+      "name": "Mobile to retrieval",
+      "baseline": {
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "violation": 1.0,
+        "returned": 3,
+        "ids": [
+          "J20",
+          "J22",
+          "J23"
+        ]
+      },
+      "filtered": {
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J04",
+          "J80",
+          "J71"
+        ]
+      },
+      "personalized": {
+        "precision": 1.0,
+        "ndcg": 1.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J11",
+          "J10",
+          "J13"
+        ]
+      }
+    },
+    {
+      "name": "Analyst to pipelines",
+      "baseline": {
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "violation": 0.6666666666666666,
+        "returned": 3,
+        "ids": [
+          "J30",
+          "J31",
+          "J32"
+        ]
+      },
+      "filtered": {
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J31",
+          "J33",
+          "J11"
+        ]
+      },
+      "personalized": {
+        "precision": 0.6666666666666666,
+        "ndcg": 0.9072836011519267,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J63",
+          "J61",
+          "J33"
+        ]
+      }
+    },
+    {
+      "name": "Frontend to backend",
+      "baseline": {
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J43",
+          "J41",
+          "J44"
+        ]
+      },
+      "filtered": {
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J43",
+          "J41",
+          "J44"
+        ]
+      },
+      "personalized": {
+        "precision": 0.3333333333333333,
+        "ndcg": 0.5562983930884396,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J04",
+          "J41",
+          "J43"
+        ]
+      }
+    },
+    {
+      "name": "Infrastructure to AI",
+      "baseline": {
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J52",
+          "J50",
+          "J54"
+        ]
+      },
+      "filtered": {
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J52",
+          "J50",
+          "J54"
+        ]
+      },
+      "personalized": {
+        "precision": 0.3333333333333333,
+        "ndcg": 0.4692787260227565,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J12",
+          "J50",
+          "J54"
+        ]
+      }
+    },
+    {
+      "name": "Quality to Android",
+      "baseline": {
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "violation": 0.3333333333333333,
+        "returned": 3,
+        "ids": [
+          "J80",
+          "J83",
+          "J81"
+        ]
+      },
+      "filtered": {
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J83",
+          "J81",
+          "J84"
+        ]
+      },
+      "personalized": {
+        "precision": 1.0,
+        "ndcg": 1.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J23",
+          "J21",
+          "J20"
+        ]
+      }
+    },
+    {
+      "name": "Backend to platform",
+      "baseline": {
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "violation": 0.3333333333333333,
+        "returned": 3,
+        "ids": [
+          "J00",
+          "J01",
+          "J02"
+        ]
+      },
+      "filtered": {
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J00",
+          "J01",
+          "J03"
+        ]
+      },
+      "personalized": {
+        "precision": 0.6666666666666666,
+        "ndcg": 0.7653606369886218,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J50",
+          "J53",
+          "J00"
+        ]
+      }
+    },
+    {
+      "name": "Design to web",
+      "baseline": {
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "violation": 0.3333333333333333,
+        "returned": 3,
+        "ids": [
+          "J72",
+          "J71",
+          "J70"
+        ]
+      },
+      "filtered": {
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J71",
+          "J70",
+          "J73"
+        ]
+      },
+      "personalized": {
+        "precision": 0.6666666666666666,
+        "ndcg": 0.7653606369886218,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J44",
+          "J41",
+          "J71"
+        ]
+      }
+    },
+    {
+      "name": "Backend to analysis",
+      "baseline": {
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "violation": 0.6666666666666666,
+        "returned": 3,
+        "ids": [
+          "J01",
+          "J00",
+          "J02"
+        ]
+      },
+      "filtered": {
+        "precision": 0.0,
+        "ndcg": 0.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J01",
+          "J03",
+          "J11"
+        ]
+      },
+      "personalized": {
+        "precision": 0.6666666666666666,
+        "ndcg": 0.6934264036172708,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J01",
+          "J31",
+          "J33"
+        ]
+      }
+    },
+    {
+      "name": "Stay in backend",
+      "baseline": {
+        "precision": 1.0,
+        "ndcg": 1.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J00",
+          "J02",
+          "J01"
+        ]
+      },
+      "filtered": {
+        "precision": 1.0,
+        "ndcg": 1.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J00",
+          "J02",
+          "J01"
+        ]
+      },
+      "personalized": {
+        "precision": 1.0,
+        "ndcg": 1.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J00",
+          "J04",
+          "J02"
+        ]
+      }
+    },
+    {
+      "name": "Stay in AI",
+      "baseline": {
+        "precision": 1.0,
+        "ndcg": 1.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J13",
+          "J11",
+          "J10"
+        ]
+      },
+      "filtered": {
+        "precision": 1.0,
+        "ndcg": 1.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J13",
+          "J11",
+          "J10"
+        ]
+      },
+      "personalized": {
+        "precision": 1.0,
+        "ndcg": 1.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J13",
+          "J10",
+          "J11"
+        ]
+      }
+    },
+    {
+      "name": "Stay in design",
+      "baseline": {
+        "precision": 1.0,
+        "ndcg": 1.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J74",
+          "J72",
+          "J71"
+        ]
+      },
+      "filtered": {
+        "precision": 1.0,
+        "ndcg": 1.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J74",
+          "J72",
+          "J71"
+        ]
+      },
+      "personalized": {
+        "precision": 1.0,
+        "ndcg": 1.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J74",
+          "J73",
+          "J71"
+        ]
+      }
+    },
+    {
+      "name": "Stay in QA",
+      "baseline": {
+        "precision": 1.0,
+        "ndcg": 1.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J80",
+          "J83",
+          "J81"
+        ]
+      },
+      "filtered": {
+        "precision": 1.0,
+        "ndcg": 1.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J80",
+          "J83",
+          "J81"
+        ]
+      },
+      "personalized": {
+        "precision": 1.0,
+        "ndcg": 1.0,
+        "violation": 0.0,
+        "returned": 3,
+        "ids": [
+          "J80",
+          "J83",
+          "J81"
+        ]
+      }
+    }
+  ],
+  "median_ms": 18.54
+}

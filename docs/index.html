@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MatchLab / Career search</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header><div class="brand"><b>≋</b> MatchLab</div><nav><button id="search" class="active">Workspace</button><button id="bench">Evaluation</button></nav><small><a href="https://github.com/NitishChoubey/MatchLab">Source on GitHub</a></small></header>
+<main>
+<div id="workspace">
+<section class="hero"><div><small>SEMANTIC SEARCH &nbsp; / &nbsp; 50 SYNTHETIC JOBS</small>
+<h1>Where to next?</h1><p>Compare your experience with the work you want to do next.</p></div>
+<label>Demo profile<select id="scenario"></select></label></section>
+<div class="layout">
+<aside>
+<h2>Candidate profile</h2><p class="note">Search runs on your device. Custom text downloads MiniLM once. Example profiles use precomputed similarities.</p>
+<label>Experience <input type="file" id="pdf" accept=".pdf" hidden></label>
+<button id="upload" class="link">Import résumé PDF</button>
+<textarea id="resume" aria-label="Resume text" rows="5" maxlength="20000"></textarea>
+<label>Career goal<input id="goal" maxlength="500"></label>
+<label>Allowed on-site cities<input id="cities" placeholder="Any city"></label>
+<div class="pair"><label>Work mode<select id="mode"><option value="any">Any</option><option value="remote">Remote</option><option value="onsite">On-site</option></select></label>
+<label>Min ₹ / month<input id="minimum" type="number" min="0" value="0"></label></div>
+<label>Exclude titles containing<input id="exclude" placeholder="e.g. Android, QA"></label>
+<p class="note">Separate entries with commas. Unknown pay stays visible for review.</p>
+<button id="run" class="primary">Compare matches &nbsp; →</button>
+<details hidden><summary>AI preference assistant</summary>
+<p class="note">Optional. Sends your instruction and preferences to the configured model. Résumé text stays local. Review edits before running.</p>
+<textarea id="message" aria-label="Preference change" placeholder="Remote only, at least ₹30,000 per month"></textarea><button id="propose">Suggest edits</button></details>
+<details><summary>Saved preferences</summary><p class="note">Last 10 snapshots in this browser. No résumé text.</p>
+<button id="save">Save filters</button><button id="clear">Clear history</button><div id="history"></div></details>
+</aside>
+<section><div id="status" role="status"></div><div id="matches"></div></section>
+</div></div>
+<section id="evaluation" hidden></section>
+</main><script type="module" src="./main.js"></script>
+</body></html>
