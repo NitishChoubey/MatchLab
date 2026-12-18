@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env*
+!.env.example
+*.sqlite*
+*.db
+*.pdf
+.local/
+.idea/
+.vscode/
+COMMIT_PLAN.md
