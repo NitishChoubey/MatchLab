@@ -1,0 +1,27 @@
+*{box-sizing:border-box}body{margin:0;color:#152c30;background:#f6f7f3;font:15px/1.5 "Segoe UI",sans-serif}
+header,.hero,.pair,.row,nav,.brand{display:flex;justify-content:space-between;align-items:center;gap:12px}
+header{padding:15px 5%;background:white;border-bottom:1px solid #dae1da}
+.brand{font-size:22px;font-weight:750;letter-spacing:-1px}.brand b{background:#13463f;color:#b7fa9b;border-radius:10px;padding:0 8px;font-size:26px}
+small{font:bold 11px monospace;letter-spacing:1px;color:#347460}
+main{max-width:1480px;margin:auto;padding:32px 5% 80px}
+h1{font-size:clamp(34px,4vw,54px);letter-spacing:-2px;line-height:1.1;margin:10px 0}
+p{color:#52666a;margin:6px 0 14px}h2{font-size:18px;margin:0 0 12px}h3{margin:8px 0 3px;line-height:1.2;font-size:19px}
+.layout{display:grid;grid-template-columns:300px 1fr;gap:26px;margin-top:20px}
+aside,article,.panel{background:white;border:1px solid #dde4de;padding:19px;border-radius:16px;min-width:0}
+aside{align-self:start}label{display:block;font-size:13px;font-weight:600;margin-top:10px;flex:1}
+input,textarea,select,button{font:inherit;color:inherit;border:1px solid #d5dfd9;background:#fcfdfb;border-radius:8px;padding:9px}
+textarea,input,select{width:100%;margin-top:5px;font-size:14px;font-weight:400}textarea{resize:vertical}
+button,summary{cursor:pointer;font-weight:600;font-size:13px}button:hover,.active{background:#e1f5e6;color:#14543d}button:disabled{opacity:.55}
+nav button,.link{border:none;background:none}.link{color:#16735c;padding:2px 0}
+.primary{background:#13463f;color:white;width:100%;padding:13px}.primary:hover{background:#236958;color:white}
+.note,.meta{font-size:13px;color:#586e6b}.hero label{max-width:260px}
+details{border-top:1px solid #e6eae6;margin-top:14px;padding-top:12px}
+.columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+article{margin-bottom:12px}article.good{border-top:3px solid #36856d}
+.badge{display:inline-block;font-size:12px;background:#e5f5eb;color:#11614a;padding:3px 8px;margin:3px 4px 0 0;border-radius:6px}
+.warn{color:#933e1f;background:#fff0de}#status{margin-bottom:10px;font-size:14px;color:#805027}
+.track{background:#e9eeea;border-radius:4px;height:8px;margin:6px 0 12px;overflow:hidden}.track div{height:100%;background:#34856c}
+.panel{margin:14px 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+#history button{display:block;margin:6px 0;width:100%}section,div{min-width:0;overflow-wrap:anywhere}
+@media(max-width:1000px){.layout{grid-template-columns:270px 1fr}.columns,.grid{grid-template-columns:1fr}}
+@media(max-width:720px){.layout{display:block}aside{margin-bottom:20px}.hero{display:block}header small{display:none}header{flex-wrap:wrap}nav{gap:0}main{padding-top:20px}}
